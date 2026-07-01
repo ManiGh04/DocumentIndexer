@@ -38,8 +38,8 @@ Make sure Go is installed on your system.
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/document-indexer-go.git
-cd document-indexer-go
+git clone https://github.com/ManiGh04/DocumentIndexer.git
+cd DocumentIndexer
 ```
 
 Run the indexer with a directory of text files:
